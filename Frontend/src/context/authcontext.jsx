@@ -10,7 +10,8 @@ import axios from 'axios';
 
 // Configure axios defaults
 axios.defaults.withCredentials = true;
-axios.defaults.baseURL = 'https://languge-translater.onrender.com';
+axios.defaults.baseURL =
+  import.meta.env.VITE_API_URL || 'https://languge-translater.onrender.com';
 
 export const AuthContext = createContext();
 
